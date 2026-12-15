@@ -1,29 +1,35 @@
-<img align="right" src="https://media1.tenor.com/m/xYHLtGhDlvkAAAAC/pixel-duck.gif" width="90" alt="Patinho em pixel art caminhando">
+<div align="center">
 
-# Hayverson Monteiro
+![Hayverson Monteiro — Fullstack com foco em frontend](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hayverson%20Monteiro&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Fullstack%20com%20foco%20em%20Frontend%20%E2%80%A2%20React%20%E2%80%A2%20TypeScript%20%E2%80%A2%20Next.js&descAlignY=58&descSize=17)
 
-Desenvolvedor fullstack com foco em frontend e estudante de Ciência da Computação na UTFPR.
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-203A43?style=for-the-badge&logo=vercel&logoColor=white)](https://hayversong.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hayverson-monteiro/)
+[![Currículo Lattes](https://img.shields.io/badge/Curr%C3%ADculo_Lattes-2C5364?style=for-the-badge&logo=googlescholar&logoColor=white)](https://busca-cv-lattes.cnpq.br/curriculo/2066246136667544)
+[![E-mail](https://img.shields.io/badge/E--mail-203A43?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hayversoon@gmail.com)
 
-[Portfólio](https://hayversong.vercel.app) · [LinkedIn](https://www.linkedin.com/in/hayverson-monteiro/) · [Currículo Lattes](https://busca-cv-lattes.cnpq.br/curriculo/2066246136667544) · [E-mail](mailto:hayversoon@gmail.com)
+</div>
 
-Desenvolvo interfaces com React, TypeScript e Next.js. Presto atenção à navegação por teclado e ao que acontece quando os dados demoram a chegar ou uma requisição falha. No backend, uso Go e Python.
+## 👋 Sobre mim
 
-Meu interesse por jogos também virou tema de pesquisa. No TCC, comparo algoritmos de geração procedural de masmorras.
+Estudo **Ciência da Computação na UTFPR** e desenvolvo aplicações web com foco em interfaces acessíveis e responsivas. No backend, trabalho com Go e Python. Meu interesse por jogos virou tema do meu TCC, em que comparo algoritmos de geração procedural de masmorras.
 
-## Projetos
+## 🛠️ Tecnologias
 
-**[DunGenLab](https://github.com/Hayversong/DunGenLab)** · [Ver demonstração](https://hayversong.github.io/DunGenLab/)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,js,tailwind,vite,html,css" alt="React, TypeScript, Next.js, JavaScript, Tailwind CSS, Vite, HTML e CSS"><br>
+  <img src="https://skillicons.dev/icons?i=go,py,sqlite,docker,git,linux,vitest" alt="Go, Python, SQLite, Docker, Git, Linux e Vitest">
+</p>
 
-Visualizador em React e TypeScript que mostra, passo a passo, como diferentes algoritmos constroem masmorras. É possível reproduzir mapas com a mesma seed e exportá-los em PNG ou JSON.
+## 🚀 Projetos em destaque
 
-**[Patchnotes](https://github.com/Hayversong/app-patchnotes)**
+🗺️ **[DunGenLab](https://github.com/Hayversong/DunGenLab)** · [Ver demo](https://hayversong.github.io/DunGenLab/)<br>
+Acompanhe a geração de masmorras passo a passo em um canvas e exporte o mapa em PNG ou JSON.
 
-Painel em Next.js para acompanhar métricas e registrar o desenvolvimento de jogos. Usei MSW para simular a API e testar como a interface responde a erros e à ausência de dados.
+📝 **[Patchnotes](https://github.com/Hayversong/app-patchnotes)**<br>
+Painel em Next.js para registrar o desenvolvimento de jogos e acompanhar métricas, com API simulada via MSW.
 
-**[QuestBoard](https://github.com/Hayversong/questboard)**
+⚔️ **[QuestBoard](https://github.com/Hayversong/questboard)**<br>
+Kanban com experiência e conquistas por tarefa concluída, feito com JavaScript, Go e SQLite.
 
-Quadro Kanban em que cada tarefa concluída rende experiência e desbloqueia conquistas. Implementei o recurso de arrastar e soltar em JavaScript puro e o backend em Go com SQLite.
-
-**[Gerador de masmorras 2D](https://github.com/Hayversong/tcc-gerador-masmorras)** · TCC
-
-Experimento que compara os algoritmos BSP e Digger por meio de métricas dos mapas gerados, com integração à Godot.
+🎓 **[Gerador de masmorras 2D](https://github.com/Hayversong/tcc-gerador-masmorras)** · TCC<br>
+Comparação dos mapas gerados pelos algoritmos BSP e Digger, com análise de métricas e integração à Godot.
